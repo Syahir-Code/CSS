@@ -1,0 +1,22 @@
+body{
+    background-image: url("images.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;  
+    background-size: cover;  /* cover whole webpage */
+}
+
+h1{
+    background: linear-gradient(to right,skyblue, white);  
+    /* fading color effect, with color direction: right, top,... */
+    background-repeat: no-repeat;  /* not to repeat bg pattern */
+    background-attachment: fixed;  /* to fill the webpage with background color */
+}
+
+p{
+    background: linear-gradient(to left,skyblue, white);  
+    /* fading color effect, with color direction: right, top,... */
+    background-repeat: no-repeat;  /* not to repeat bg pattern */
+    background-attachment: fixed;  /* to fill the webpage with background color */
+}
+

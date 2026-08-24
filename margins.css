@@ -1,0 +1,35 @@
+body{
+    margin: 0px;  
+    /* space around an element, e.g. outside of border, 
+       8px by default */
+}
+
+#box1{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 22px;
+    background: greenyellow;
+    
+
+    /* can use % instead of px, create space of n% from window size */
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    
+    /* equivalent to all sides  */
+    margin: 50px;
+
+    /* both centers the element horizontally */
+    margin-right: auto; /* stick LHS of window */
+    margin-left: auto;  /* stick RHS of window */
+}
+
+#box2{
+    border: 5px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 22px;
+    background: dodgerblue;
+}

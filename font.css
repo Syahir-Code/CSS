@@ -1,0 +1,18 @@
+body{
+    background-color: #111111;
+}
+
+h1{
+    color:#FFFFFF;
+    font-family: "Press Start 2P", "consolas", sans-serif;
+}
+
+p{
+    color: #00FF73;
+    font-family: "consolas", sans-serif;
+    /* >1 fonts since browsers doesn't support some fonts" */
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: cyan dotted underline;
+    font-size: 18px;
+}

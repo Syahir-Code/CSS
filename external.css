@@ -1,0 +1,27 @@
+
+body{
+    background-color: black;
+}
+h1{
+    color:white;
+}
+p{
+    background-color:gray;
+    color:white;
+}
+
+/* by id  */
+#p1{
+    color:tomato; 
+}
+#p2{
+    color:aqua;
+}
+
+/* by class or group */
+.odd{
+    color:red;
+}
+.even{
+    color:blue;
+}

@@ -1,0 +1,17 @@
+h1{ 
+    /* border sides */
+    border-top-style: dotted;
+    border-bottom-style: dotted;
+    border-left-style: double;
+    border-left-width: 10px;
+    border-left-color: silver;
+}
+
+
+p{
+    border-style:solid;   /* border type */
+    border-width: 5px;    /* border thickness */
+    border-color: gold;
+    border-radius: 10px;  /* smooths out border corner */
+    padding: 5px;         /* spacing between texts and border */
+}
