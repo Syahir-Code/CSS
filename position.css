@@ -1,0 +1,46 @@
+/* #id_name for id */
+
+#box1{
+    border: 1px solid;
+    height: 300px;
+    width: 300px;
+    background: skyblue;
+
+    /* to format layout of an element, types:
+       - absolute : positioned out of document order, overlaying,
+                    searches & follows a parent positined non-statically
+       - fixed    : stays in position of viewport, even when scroll
+       - relative : move an element relative to a point of origin,
+                    top-left-corner
+       - static (default) 
+       - sticky   : sticks to an edge of viewport when scroll past
+    */
+
+    /*
+    position: relative;
+    top: 150px;
+    left: 150px;
+    */
+
+    /*
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    */
+
+    position: sticky;
+    top: 0px;
+    bottom: 0px;
+}
+
+#box2{
+    border: 1px solid;
+    height: 100px;
+    width: 100px;
+    background: tomato;
+
+    /* box1 is parent of box2 */
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}

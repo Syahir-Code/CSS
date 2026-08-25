@@ -1,0 +1,49 @@
+/* tag_name : --> access pseudo_classes */
+
+a:link{
+    color: lawngreen;
+}
+
+/* visited link in purple by default */
+a:visited{
+    color:grey;
+}
+
+/* when cursor hover on the link */
+a:hover{
+    color:tomato;
+}
+
+/* when hold-down left-click of mouse on link */
+a:active{
+    color:yellow;
+}
+
+button:hover{
+    background-color: lightgrey;
+}
+
+button:active{
+    background-color: white;
+}
+
+/*
+li:nth-child(5){
+    background-color: yellow;
+}
+
+li:nth-child(even){
+    background-color: skyblue;
+}
+
+li:nth-child(odd){
+    background-color: powderblue;
+}
+*/
+
+/* pass in formula as argument, 
+e.g. 5n+1 = every fifth element starting from 1*/
+
+li:nth-child(4n+1){
+    background-color: yellow;
+}

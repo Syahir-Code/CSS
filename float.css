@@ -1,0 +1,17 @@
+/* for class type : .classname */
+
+.box{
+    width: 100px;
+    height: 100px;
+    border: 1px solid;
+    font-size: 40px;
+    text-align: center;
+    background: tomato;
+
+    float: left;
+}
+
+p{
+    /* clear stops floating left, right or both */
+    clear:left;
+}
