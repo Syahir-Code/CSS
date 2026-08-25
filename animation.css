@@ -1,0 +1,68 @@
+#box1{
+    width: 250px;
+    height: 250px;
+    background: red;
+    font-size: 225px;
+    text-align: center;
+
+    /* animation: mySlide;
+    /* animation-play-state: running;  /* running (default) or paused */
+    /* animation-iteration-count: infinite;  /* loop */
+    /* animation-delay: 1s;  /* interval between each set */
+    /* animation-timing-function: linear;  /* animation pattern */
+    /*
+    animation-timing-function types:
+    1. ease-in: accelerates
+    2. ease-out: decelerates
+    3. ease: accelerates, then decelerates
+    4. linear: constant
+    */ 
+    /* animation-duration: 2s;  */
+
+    /* shortcut for 6 properties above */
+    animation: 2s linear 1s infinite running mySlide;
+    animation: 2s linear 1s infinite running myRotate;
+    animation: 2s linear 1s infinite running myOpacity;
+    animation: 2s linear 1s infinite running myScale;
+    animation: 2s linear 1s infinite running myColorChange;
+}
+
+
+/* slide from right to left */
+@keyframes mySlide{
+    /* 100% of window width to left side */
+    from{margin-left: 100%;}  /* beginning point */
+    to{margin-left: 0%;}    /* ending point */
+}
+
+@keyframes myRotate{
+    /* when animation reach 100% */
+    /* from, to.. not compulsory */
+    100%{transform: rotateX(360deg)}
+    100%{transform: rotateY(360deg)}
+    100%{transform: rotateZ(360deg)}
+}
+
+@keyframes myOpacity{
+    50%{opacity: 0;}
+    /* fading effect */
+}
+
+@keyframes myScale{
+    50%{transform: scale(0.5, 0.5);}
+    /* shrink & grow */
+}
+
+@keyframes myColorChange{
+    20%{background-color: orange;}
+    40%{background-color: yellow;}
+    60%{background-color: green;}
+    80%{background-color: blue;}
+
+    100%{background-color: purple;}
+
+    80%{background-color: blue;}
+    60%{background-color: green;}
+    40%{background-color: yellow;}
+    20%{background-color: orange;}
+}
